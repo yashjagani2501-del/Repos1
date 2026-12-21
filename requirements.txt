@@ -1,0 +1,6 @@
+streamlit
+requests
+beautifulsoup4
+trafilatura
+deep-translator
+edge-tts
