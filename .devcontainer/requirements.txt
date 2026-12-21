@@ -1,0 +1,8 @@
+streamlit
+requests
+curl-cffi
+cloudscraper
+beautifulsoup4
+trafilatura
+deep-translator
+edge-tts
